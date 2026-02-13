@@ -32,8 +32,8 @@ const Footer = () => {
         </div>
 
         {formOpened && (
-            <div className={s.modalOverlay} onClick={closeForm}>
-                <div className={s.modal} onClick={e => e.stopPropagation()}>
+            <div className={s.modalOverlay} onMouseDown={closeForm}>
+                <div className={s.modal} onMouseDown={e => e.stopPropagation()}>
                     <button type="button" className={s.modalClose} onClick={closeForm} aria-label="Закрыть">×</button>
                     <h3 className={s.modalTitle}>Заказать звонок</h3>
                     <p className={s.modalText}>Оставьте номер телефона, и мы перезвоним вам в ближайшее время.</p>
