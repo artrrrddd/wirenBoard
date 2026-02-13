@@ -13,6 +13,7 @@
 }
 
 .cont {
+    padding: 2vw;
     z-index: 0;
     background-color: lab(2.75381% 0 0);
     gap: 20px;
@@ -20,10 +21,11 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    min-height: 120vh;
 }
 
 .aboutSection {
+    padding: 5vw;
     background-color: #141414;
     min-height: calc(100vh - 16px);
     gap: 20px;
@@ -33,11 +35,15 @@
     align-items: center;
     width: 100%;
     box-sizing: border-box;
+    padding-bottom: 24vh;
 }
 
 .serviceCont {
+    padding: 5vw;
+    flex-wrap: wrap;
     display: flex;
     justify-content: space-around;
+    gap: 5vw;
 }
 
 .wrapper {
@@ -48,11 +54,11 @@
 }
 
 .service {
+    gap: 5vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 100vh;
     text-align: left;
     font-family: 'Manrope-ExLight';
     font-size: 2.5vw;
@@ -69,11 +75,11 @@
 }
 
 .prog {
+    gap: 5vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 100vh;
     text-align: left;
     font-family: 'Manrope-ExLight';
     font-size: 2.5vw;
@@ -89,18 +95,62 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: 120vh;
     background-color: lab(2.75381% 0 0);
 }
 
 @media (max-width: 768px) {
     .header {
-        font-size: 2vw;
+        font-size: 3.8vw;
     }
     .title {
-        font-size: 4.3vw;
+        font-size: 8.6vw;
     }
     .btn {
         font-size: 0.75em;
+    }
+    
+    .prog {
+        font-size: 1.5em;
+    }
+
+    .prog li {
+        font-size: 0.75em;
+    }
+
+    .service {
+        font-size: 1.5em;
+    }
+
+    .service li {
+        font-size: 0.75em;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1440px) {
+    .header {
+        font-size: 2vw;
+    }
+    .title {
+        font-size: 4vw;
+    }
+    .btn {
+        font-size: 1em;
+    }
+    
+    .prog {
+        font-size: 2.2em;
+    }
+
+    .prog li {
+        font-size: 0.6em;
+    }
+
+    .service {
+        font-size: 2.2em;
+    }
+
+    .service li {
+        font-size: 0.6em;
     }
 }

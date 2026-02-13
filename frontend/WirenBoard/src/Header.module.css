@@ -11,10 +11,16 @@
     padding: 8px;
 }
 
+.logo {
+    max-width: 30vw;
+}
+
 .buttons {
     display: flex;
     flex-direction: row;
     gap: 10px;
+    justify-content: center;
+    align-items: center;
 }
 
 .btn {
@@ -23,6 +29,6 @@
 
 @media (max-width: 768px) {
     .btn {
-        font-size: 0.66em;
+        font-size: 0.75em;
     }
 }

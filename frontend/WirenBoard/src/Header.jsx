@@ -11,7 +11,7 @@ const Header = () => {
     return (
 
         <div className={s.Header}>
-            <img src={fullLogo} alt="logo" />
+            <img className={s.logo} src={fullLogo} alt="logo" />
         <div className={s.buttons}>
             <button className={s.btn} onClick={() => navigate('/shop')}>Портфолио работ</button>
         </div>

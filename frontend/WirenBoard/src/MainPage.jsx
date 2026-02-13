@@ -7,10 +7,11 @@ const MainPage = () => {
     return (
         <>
         <div className={s.aboutSection}>
-            <div className={s.title}>Компания "Эланд"</div>
+            <div className={s.title}>Компания <span className={s.eland}>"Эланд"</span></div>
             <div className={s.header}>
             Проектирование, монтаж и программирование систем автоматизации и умных домов на базе Wiren Board
-            </div></div>
+            </div>
+            </div>
         <div className={s.cont}>
         <div className={s.title}>Официальный интегратор <span className={s.brand}>WirenBoard</span> в Иркутске</div>
         <div className={s.header}>Мы являемся официальным интегратором WirenBoard и работаем по рекомендациям производителя</div>

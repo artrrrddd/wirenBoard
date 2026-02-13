@@ -17,13 +17,13 @@ const Footer = () => {
         <div className={s.footer}>
             <span>Иркутск, ул. Ярославского, 302а</span>
             <div className={s.telWrap}>
-            <button onClick={openForm}>Заказать звонок</button>
+            <button className={s.orderCall} onClick={openForm}>Заказать звонок</button>
             <div className={s.tel}>
-            <a href="tel:+73952553310" aria-label="Контактный телефон" className="footer__phone">
+            <a href="tel:+73952553310" aria-label="Контактный телефон" className={s.num}>
                         +7 (3952)
                         <span>55-33-10</span>
                     </a>
-            <a href="tel:+73952553379" aria-label="Контактный телефон" className="footer__phone">
+            <a href="tel:+73952553379" aria-label="Контактный телефон" className={s.num}>
                         +7 (3952)
                         <span>55-33-79</span>
                     </a>
