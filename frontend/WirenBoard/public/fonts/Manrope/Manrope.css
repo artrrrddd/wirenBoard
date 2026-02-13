@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Manrope-Light';
+    src: local('Manrope-Light'), url("./Manrope-Light.woff2") format('woff2');
+}
+
+@font-face {
+    font-family: 'Manrope-ExLight';
+    src: local('Manrope-ExLight'), url("./Manrope-ExtraLight.woff2") format('woff2');
+}

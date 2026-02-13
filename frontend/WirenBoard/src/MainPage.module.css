@@ -1,0 +1,106 @@
+.title {
+    font-size: 2.5vw;
+    font-family: 'Manrope-ExLight', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.brand {
+    color: #66A61E;
+}
+
+.header {
+    font-size: 1vw;
+    font-family: 'Manrope-Light', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.cont {
+    z-index: 0;
+    background-color: lab(2.75381% 0 0);
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.aboutSection {
+    background-color: #141414;
+    min-height: calc(100vh - 16px);
+    gap: 20px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.serviceCont {
+    display: flex;
+    justify-content: space-around;
+}
+
+.wrapper {
+    border: solid 1px #333;
+    border-radius: 10px;
+    display: flex;
+    background-color: lab(7.78201% -.0000149012 0);
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: left;
+    font-family: 'Manrope-ExLight';
+    font-size: 2.5vw;
+}
+
+.service li {
+    margin: 20px;
+    font-size: 1vw;
+    font-family: 'Manrope-Light'
+}
+
+.sprut {
+    color: #fcb33e;
+}
+
+.prog {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: left;
+    font-family: 'Manrope-ExLight';
+    font-size: 2.5vw;
+}
+
+.prog li {
+    margin: 20px;
+    font-size: 1vw;
+    font-family: 'Manrope-Light'
+}
+
+.portfolio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: lab(2.75381% 0 0);
+}
+
+@media (max-width: 768px) {
+    .header {
+        font-size: 2vw;
+    }
+    .title {
+        font-size: 4.3vw;
+    }
+    .btn {
+        font-size: 0.75em;
+    }
+}
